@@ -1,0 +1,10 @@
+2026-07-14T09:19:04+01:00 10.20.8.61 r.donnelly CONNECT harbourline-invoices.com:443 200 4118 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0" referrer=outlook
+2026-07-14T09:19:07+01:00 10.20.8.61 r.donnelly GET https://harbourline-invoices.com/portal/statement?ref=INV-2026-4471&u=rdonnelly 200 21447 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0"
+2026-07-14T09:19:31+01:00 10.20.8.61 r.donnelly GET https://harbourline-invoices.com/portal/dl/Statement_INV-2026-4471.zip 200 184922 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0"
+2026-07-14T09:21:58+01:00 10.20.8.61 r.donnelly GET http://45.144.30.112/upd/svc.dat 200 391168 "Microsoft BITS/7.8"
+2026-07-14T09:23:12+01:00 10.20.8.61 r.donnelly CONNECT cdn-telemetry-eu.net:443 200 1874 "-"
+2026-07-14T09:24:12+01:00 10.20.8.61 r.donnelly CONNECT cdn-telemetry-eu.net:443 200 1902 "-"
+2026-07-14T09:25:13+01:00 10.20.8.61 r.donnelly CONNECT cdn-telemetry-eu.net:443 200 1866 "-"
+2026-07-14T09:26:12+01:00 10.20.8.61 r.donnelly CONNECT cdn-telemetry-eu.net:443 200 1888 "-"
+2026-07-14T09:27:13+01:00 10.20.8.61 r.donnelly CONNECT cdn-telemetry-eu.net:443 200 1871 "-"
+2026-07-14T10:02:44+01:00 10.20.8.61 r.donnelly CONNECT cdn-telemetry-eu.net:443 200 1893 "-"

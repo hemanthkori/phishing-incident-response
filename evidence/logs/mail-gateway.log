@@ -1,0 +1,5 @@
+2026-07-14T09:12:41+01:00 msgid=<a41f9c33e0b74d2eb6ff@harbourline-invoices.com> from=billing@harbourline-invoices.com rcpt=r.donnelly@harbourline.ie spf=fail dkim=none dmarc=fail action=DELIVERED reason="sender domain not on blocklist; dmarc policy p=none"
+2026-07-14T09:12:41+01:00 msgid=<b52a0d44f1c85e3fc700@harbourline-invoices.com> from=billing@harbourline-invoices.com rcpt=c.byrne@harbourline.ie spf=fail dkim=none dmarc=fail action=DELIVERED reason="sender domain not on blocklist; dmarc policy p=none"
+2026-07-14T09:12:42+01:00 msgid=<c63b1e55a2d96f4ad811@harbourline-invoices.com> from=billing@harbourline-invoices.com rcpt=m.okeeffe@harbourline.ie spf=fail dkim=none dmarc=fail action=DELIVERED reason="sender domain not on blocklist; dmarc policy p=none"
+2026-07-14T09:12:42+01:00 msgid=<d74c2f66b3ea705be922@harbourline-invoices.com> from=billing@harbourline-invoices.com rcpt=finance@harbourline.ie spf=fail dkim=none dmarc=fail action=DELIVERED reason="sender domain not on blocklist; dmarc policy p=none"
+2026-07-14T11:48:03+01:00 action=QUARANTINE_RETROACTIVE msgids=4 rule="IR-2026-0417 manual purge" operator=h.kori
