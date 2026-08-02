@@ -1,0 +1,30 @@
+Return-Path: <accounts@kilbeggan-freight.ie>
+Received: from mail.kilbeggan-freight.ie (mail.kilbeggan-freight.ie [212.129.14.8])
+	by mx01.harbourline.ie (Postfix) with ESMTPS id 1D77C3B29A
+	for <r.donnelly@harbourline.ie>; Wed, 15 Jul 2026 11:04:12 +0100 (IST)
+Authentication-Results: mx01.harbourline.ie;
+	spf=pass (mx01.harbourline.ie: domain of kilbeggan-freight.ie designates
+	 212.129.14.8 as permitted sender) smtp.mailfrom=accounts@kilbeggan-freight.ie;
+	dkim=pass header.d=kilbeggan-freight.ie;
+	dmarc=pass (p=reject dis=none) header.from=kilbeggan-freight.ie
+From: "Kilbeggan Freight Accounts" <accounts@kilbeggan-freight.ie>
+Reply-To: <accounts@kilbeggan-freight.ie>
+To: <r.donnelly@harbourline.ie>
+Subject: Invoice KF-8842 now overdue - payment reminder
+Date: Wed, 15 Jul 2026 11:04:05 +0100
+Message-ID: <7742aa10bd9e4c1f8823@kilbeggan-freight.ie>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+
+Hi Roisin,
+
+Invoice KF-8842 (EUR 2,140.00) is now 12 days past terms. Could you confirm
+where it sits in the payment run when you get a chance?
+
+Statement is on the portal as usual: https://kilbeggan-freight.ie/statements
+
+No rush if it is already scheduled, just tidying up the ledger before month end.
+
+Thanks,
+Aoife Nolan
+Kilbeggan Freight Ltd

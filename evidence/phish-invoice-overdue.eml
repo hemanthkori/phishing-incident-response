@@ -1,0 +1,67 @@
+Return-Path: <billing@harbourline-invoices.com>
+Received: from mail.harbourline-invoices.com (mail.harbourline-invoices.com [45.144.30.112])
+	by mx01.harbourline.ie (Postfix) with ESMTPS id 8C41A2A17F
+	for <r.donnelly@harbourline.ie>; Tue, 14 Jul 2026 09:12:41 +0100 (IST)
+Received: from WIN-3RK9BQ2 (unknown [45.144.30.112])
+	by mail.harbourline-invoices.com (Postfix) with ESMTPA id 22E7B4114C;
+	Tue, 14 Jul 2026 08:12:33 +0000 (UTC)
+Authentication-Results: mx01.harbourline.ie;
+	spf=fail (mx01.harbourline.ie: domain of harbourline-invoices.com does not
+	 designate 45.144.30.112 as permitted sender) smtp.mailfrom=billing@harbourline-invoices.com;
+	dkim=none (message not signed);
+	dmarc=fail (p=none dis=none) header.from=harbourline-invoices.com
+Received-SPF: fail (mx01.harbourline.ie: domain of harbourline-invoices.com
+	does not designate 45.144.30.112 as permitted sender)
+From: "Harbourline Accounts Payable" <billing@harbourline-invoices.com>
+Reply-To: <accounts.recovery@mailfence.com>
+To: <r.donnelly@harbourline.ie>
+Subject: OVERDUE: Invoice INV-2026-4471 - final notice before referral
+Date: Tue, 14 Jul 2026 09:12:30 +0100
+Message-ID: <a41f9c33e0b74d2eb6ff@harbourline-invoices.com>
+X-Mailer: Microsoft Outlook 16.0
+X-Priority: 1 (Highest)
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_NextPart_000_0011"
+
+------=_NextPart_000_0011
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear Roisin,
+
+Our records show invoice INV-2026-4471 (EUR 18,430.00) remains unpaid 34 =
+days past terms. Finance has flagged this account for referral to =
+collections at close of business today.
+
+Please review the statement and confirm payment status immediately:
+
+https://harbourline-invoices.com/portal/statement?ref=3DINV-2026-4471&u=3D=
+rdonnelly
+
+If payment has already been issued, forward the remittance advice to this =
+address and I will hold the referral.
+
+Regards,
+
+Sean Whelan
+Accounts Payable | Harbourline Logistics Ltd
+Direct: +353 1 906 4472
+
+------=_NextPart_000_0011
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body style=3D"font-family:Calibri,sans-serif;font-size:11pt">
+<p>Dear Roisin,</p>
+<p>Our records show invoice <b>INV-2026-4471</b> (EUR 18,430.00) remains =
+unpaid <b>34 days past terms</b>. Finance has flagged this account for =
+referral to collections at close of business today.</p>
+<p><a href=3D"https://harbourline-invoices.com/portal/statement?ref=3DINV-=
+2026-4471&u=3Drdonnelly">Review statement and confirm payment status</a></p>
+<p>If payment has already been issued, forward the remittance advice to =
+this address and I will hold the referral.</p>
+<p>Regards,<br>Sean Whelan<br>Accounts Payable | Harbourline Logistics =
+Ltd<br>Direct: +353 1 906 4472</p>
+</body></html>
+
+------=_NextPart_000_0011--
